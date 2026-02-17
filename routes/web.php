@@ -14,6 +14,10 @@ Route::get('/', function () {
     return Inertia::render('Home');
 });
 
+// Route::get('/about', function () {
+//     return Inertia::render('About');
+// });
+
 // http://localhost:8000/about
 // Route::get('/about', function () {
 //     return Inertia::render('About');
